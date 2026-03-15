@@ -17,7 +17,7 @@ This project is a coding challenge submission for Telus, demonstrating full-stac
 - **Frontend**: React.js
 - **Backend**: FastAPI (Python)
 - **Database**: SQLite
-- **Containerization**: Docker & Docker Compose
+- **Containerization**: Docker Desktop
 - **External API**: Open Trivia Database (OpenTDB)
 
 ## Architecture
@@ -49,7 +49,7 @@ The Open Trivia Database (OpenTDB) is a free, open-source API that provides a la
 
 ## Prerequisites
 
-- Docker and Docker Compose installed on your system
+- Docker Desktop installed on your system
 
 ## Setup and Installation
 
@@ -64,7 +64,7 @@ The Open Trivia Database (OpenTDB) is a free, open-source API that provides a la
    ```
 
    This will:
-   - Build and run the backend API on port 5000
+   - Build and run the backend FastAPI on port 5000
    - Build and run the frontend React app on port 3000
 
 ## Usage
@@ -84,7 +84,7 @@ The Open Trivia Database (OpenTDB) is a free, open-source API that provides a la
 - **Port conflicts**: Ensure ports 3000 and 5000 are not in use by other applications.
 - **Docker issues**: Make sure Docker Desktop is running and you have sufficient resources allocated.
 - **Build failures**: If `docker-compose up --build` fails, try `docker system prune` to clean up unused images and retry.
-- **Database persistence**: The SQLite database is stored locally in the backend container. Favorites persist between runs unless the container is removed.
+- **Database persistence**: The SQLite database is stored locally in the backend container. Favorites doesnot persist between runs.
 
 ### Frontend
 
@@ -92,14 +92,8 @@ The Open Trivia Database (OpenTDB) is a free, open-source API that provides a la
 2. Install dependencies: `npm install`
 3. Start the development server: `npm start`
 
-### Database
+### Backeend
 
-The database is handled via Docker in the compose file. For local development, you can run PostgreSQL separately.
-
-## Technologies Used
-
-- **Frontend**: React
-- **Backend**: FastAPI (Python)
-- **Database**: PostgreSQL
-- **Containerization**: Docker & Docker Compose
-- **External API**: Open Trivia Database
+1. Navigate to `backend/` directory.
+2. Install dependencies: `pip install requirements.txt`
+3. Start the development server: `python app.py`
